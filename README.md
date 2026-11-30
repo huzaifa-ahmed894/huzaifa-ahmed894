@@ -1,10 +1,15 @@
+<!-- ================= TOP GIF ================= -->
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="600" alt="Coding animation" />
+</p>
+
 <!-- ================= HEADER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:6a11cb,100:2575fc&height=260&section=header&text=Huzaifa%20Ahmed&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Aspiring%20AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20Builder%20%E2%80%A2%20Designer&descSize=18&descAlignY=62" alt="Huzaifa Ahmed" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=230&section=header&text=Huzaifa%20Ahmed&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Aspiring%20AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20Builder%20%E2%80%A2%20Designer&descSize=17&descAlignY=60" alt="Huzaifa Ahmed" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2575FC&center=true&vCenter=true&width=720&height=45&lines=Hey+%F0%9F%91%8B+I'm+Huzaifa+from+Karachi%2C+Pakistan;CS+Undergraduate+%40+DUET+%F0%9F%8E%93;Building+Agentic+AI+with+FastAPI+%2B+LangGraph+%E2%9A%A1;1st+Place+%E2%80%A2+AI+Short+Film+Competition+%F0%9F%8F%86" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2575FC&center=true&vCenter=true&width=900&height=45&lines=Hey+%F0%9F%91%8B+I'm+Huzaifa+from+Karachi%2C+Pakistan;CS+Undergraduate+%40+DUET+%F0%9F%8E%93;Building+Agentic+AI+with+FastAPI+%2B+LangGraph+%E2%9A%A1;1st+Place+%E2%80%A2+AI+Short+Film+Competition+%F0%9F%8F%86" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -17,10 +22,6 @@
   <img src="https://img.shields.io/badge/Open_to-AI_Internships-00c853?style=flat-square" alt="Open to AI internships" />
   <img src="https://img.shields.io/github/followers/huzaifa-ahmed894?style=flat-square&logo=github&color=2575fc&label=Followers" alt="Followers" />
   <img src="https://komarev.com/ghpvc/?username=huzaifa-ahmed894&label=Profile%20Views&color=6a11cb&style=flat-square" alt="Profile views" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="480" alt="Coding animation" />
 </p>
 
 <!-- ================= ABOUT ================= -->
@@ -122,6 +123,11 @@
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=huzaifa-ahmed894&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa-ahmed894&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+</p>
+
+<h3 align="center">📈 Contribution Graph</h3>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=huzaifa-ahmed894&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&custom_title=Contribution%20Graph" width="100%" alt="Contribution graph" />
 </p>
 
 <!-- ================= FOOTER ================= -->
