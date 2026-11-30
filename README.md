@@ -125,11 +125,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa-ahmed894&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
-<h3 align="center">📈 Contribution Graph</h3>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=huzaifa-ahmed894&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&custom_title=Contribution%20Graph" width="100%" alt="Contribution graph" />
-</p>
-
 <!-- ================= FOOTER ================= -->
 <h3 align="center">💬 Let's build something great together</h3>
 
