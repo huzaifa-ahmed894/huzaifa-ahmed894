@@ -1,6 +1,6 @@
 <!-- ================= TOP GIF ================= -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212748842-9fcbad5b-6173-4175-8a61-521f3dbb7514.gif" />
+  <img src="https://user-images.githubusercontent.com/74038190/240815068-993370af-11f4-48e7-9e0d-e5b79c2e7890.gif" width="100%" alt="Animated banner" />
 </p>
 
 <!-- ================= HEADER ================= -->
