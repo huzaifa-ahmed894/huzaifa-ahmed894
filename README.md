@@ -1,40 +1,162 @@
-<h1 align="center">Hey 👋, I'm Huzaifa Ahmed</h1>
-<h3 align="center">Aspiring AI Engineer from Karachi, Pakistan</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=huzaifa-ahmed894&label=Profile%20views&color=0e75b6&style=flat" alt="huzaifa-ahmed894" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=huzaifa-ahmed894" alt="huzaifa-ahmed894" /></a> </p>
-
-- 🔭 I’m currently working on **Agentic AI**
-
-- 🌱 I’m currently learning **LangGraph, RAG, MCP Servers, and building AI agents**
-
-- 👯 I’m looking to collaborate on **AI agents, Python/FastAPI projects and Web Dev**
-
-- 🤝 I’m looking for help with **Deploying and scaling AI applications**
-
-- 👨‍💻 All of my projects are available at [https://github.com/huzaifa-ahmed894](https://github.com/huzaifa-ahmed894)
-
-- 💬 Ask me about **Python, Flask, FastAPI, prompt engineering, and graphic design**
-
-- 📫 How to reach me **ahmedhuzaifa894@gmail.com**
-
-- 📄 Know about my experiences [Worked For a Restaurant as a Graphic Designer and Video Editor for over a year](Worked For a Restaurant as a Graphic Designer and Video Editor for over a year)
-
-- ⚡ Fun fact **I won 1st place in an AI short film competition at the Karachi Youth Summit 🏆**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/huzaifa-ahmed-cs/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/huzaifa-ahmed-cs/" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/share/151qth7mwrd/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/share/151qth7mwrd/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/_huzzaifaa_?dmpr=mw92d2d6ywr4dghwmq==" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/_huzzaifaa_?dmpr=mw92d2d6ywr4dghwmq==" height="30" width="40" /></a>
+<!-- ================= HEADER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:2F81F7&height=200&section=header&text=Huzaifa%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Aspiring%20AI%20Engineer%20%7C%20Karachi%2C%20Pakistan&descSize=18&descAlignY=58" alt="Header" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=CS+Undergraduate+%40+DUET;Python+for+AI+Trainee+%40+Ashreitech+Academy;Building+Agentic+AI+with+FastAPI+%2B+LangGraph;1st+Place+%7C+AI+Short+Film+Competition+%F0%9F%8F%86" alt="Typing SVG" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=huzaifa-ahmed894&show_icons=true&locale=en&layout=compact" alt="huzaifa-ahmed894" /></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/huzaifa-ahmed-cs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ahmedhuzaifa894@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/_huzzaifaa_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/share/151qth7mwrd/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=huzaifa-ahmed894&show_icons=true&locale=en" alt="huzaifa-ahmed894" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=huzaifa-ahmed894&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/huzaifa-ahmed894?style=flat&logo=github&color=0e75b6" alt="Followers" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=huzaifa-ahmed894&" alt="huzaifa-ahmed894" /></p>
+---
+
+## 👨‍💻 About Me
+
+I'm a Computer Science undergraduate at **DUET, Karachi**, currently training in the **Python for AI** track at Ashreitech Academy (NASTP). I enjoy building AI agents and backend systems, and I bring a designer's eye to everything I make. I'm actively seeking an **AI internship**.
+
+<table align="center">
+  <tr>
+    <td>🔭 <b>Working on</b></td>
+    <td>Agentic AI: Enterprise AI Agent for a restaurant</td>
+  </tr>
+  <tr>
+    <td>🌱 <b>Learning</b></td>
+    <td>LangGraph, RAG, MCP Servers, building AI agents</td>
+  </tr>
+  <tr>
+    <td>👯 <b>Collaborating on</b></td>
+    <td>AI agents, Python/FastAPI projects, Web Dev</td>
+  </tr>
+  <tr>
+    <td>🤝 <b>Looking for help with</b></td>
+    <td>Deploying and scaling AI applications</td>
+  </tr>
+  <tr>
+    <td>💬 <b>Ask me about</b></td>
+    <td>Python, Flask, FastAPI, prompt engineering, graphic design</td>
+  </tr>
+  <tr>
+    <td>⚡ <b>Fun fact</b></td>
+    <td>Won 1st place in an AI short film competition at the Karachi Youth Summit 🏆</td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<h4 align="center">Languages & Frameworks</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,flask,fastapi,nodejs,tailwind,bootstrap&perline=9" alt="Languages and frameworks" />
+</p>
+
+<h4 align="center">Databases & Tools</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sqlite,mysql,mongodb,git,github,vscode,postman&perline=7" alt="Databases and tools" />
+</p>
+
+<h4 align="center">AI / Data</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pandas,numpy,sklearn&perline=3" alt="AI and data" />
+</p>
+<p align="center">
+  <sub>Machine Learning · Prompt Engineering · RAG · MCP Servers · LangGraph · NotebookLM</sub>
+</p>
+
+<h4 align="center">Design & Video</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ps,ai,pr,canva&perline=4" alt="Design and video" />
+</p>
+<p align="center">
+  <sub>Also: Filmora · CapCut</sub>
+</p>
+
+---
+
+## 📂 Featured Projects
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/huzaifa-ahmed894/YOUR-AI-AGENT-REPO">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=huzaifa-ahmed894&repo=YOUR-AI-AGENT-REPO&theme=tokyonight&hide_border=true" alt="Enterprise AI Agent" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/huzaifa-ahmed894/YOUR-TRANSLATION-REPO">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=huzaifa-ahmed894&repo=YOUR-TRANSLATION-REPO&theme=tokyonight&hide_border=true" alt="Language Translation Tool" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+| Project | Description | Stack |
+|---|---|---|
+| 🍽️ **Enterprise AI Agent** | Fully working AI agent for a restaurant (Xander's used as the reference use case, not an official product) | FastAPI, LangGraph, Node.js, SQLite |
+| 🌐 **Language Translation Tool** | Web app for translating text between languages | Python, Flask, HTML, JavaScript |
+| 🔗 **CouplingLens** | Website on high coupling and refactoring, plus the full project report | Software Engineering group project |
+
+---
+
+## 💼 Experience
+
+| Role | Where | When |
+|---|---|---|
+| 🎓 **Python for AI Track Trainee** | Ashreitech Academy, NASTP | Sep 2026 – Present |
+| 🤖 **AI Intern (Remote)** | CodeAlpha | Sep 2026 |
+| 🎨 **Graphic Designer & Content Creator (Freelance)** | Nature Cafe and Bar, Thriftinity, Pizza 360 | Sep 2025 – May 2026 |
+
+## 📜 Certifications & Achievements
+
+- 🏆 **1st Position**, AI Short Film Competition, Karachi Youth Summit 2026
+- 🎓 Google AI Essentials Professional Career Certificate
+- 🧠 Gemini and AI Tools Training (responsible AI, prompting frameworks, NotebookLM, Deep Research)
+- 💼 Deloitte Virtual Experience Program: Python data unification task
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=huzaifa-ahmed894&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa-ahmed894&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=huzaifa-ahmed894&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+### 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=huzaifa-ahmed894&theme=tokyo-night&hide_border=true&area=true&custom_title=Commit%20History" alt="Contribution graph" />
+</p>
+
+### 🏆 Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=huzaifa-ahmed894&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="Trophies" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>Open to AI internship opportunities. Let's build something great together. 🚀</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:2F81F7&height=100&section=footer" alt="Footer" />
+</p>
