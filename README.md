@@ -1,185 +1,136 @@
-::: {align="center"}
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:2563eb&height=190&section=header&text=Huzaifa%20Ahmed&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20in%20Progress%20%7C%20Agentic%20AI%20Builder%20%7C%20Creative%20Technologist&descSize=15&descAlignY=61" width="100%" alt="Huzaifa Ahmed profile header" />`{=html}
-
-`<a href="https://readme-typing-svg.demolab.com">`{=html}
-`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=60A5FA&center=true&vCenter=true&width=620&height=35&lines=Building+useful+AI-powered+products;Exploring+Agentic+AI%2C+RAG+%26+backend+systems;Engineering+with+a+creative+eye" alt="Typing introduction" />`{=html}
-`</a>`{=html}
-
-```{=html}
-<p>
-```
-`<a href="https://www.linkedin.com/in/huzaifa-ahmed-cs">`{=html}`<img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}`</a>`{=html}
-`<a href="mailto:ahmedhuzaifa894@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />`{=html}`</a>`{=html}
-`<a href="https://github.com/huzaifa-ahmed894?tab=repositories">`{=html}`<img src="https://img.shields.io/badge/Projects-Explore-111827?style=flat-square&logo=github&logoColor=white" alt="Projects" />`{=html}`</a>`{=html}
-`<img src="https://komarev.com/ghpvc/?username=huzaifa-ahmed894&style=flat-square&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />`{=html}
-```{=html}
+<!-- ================= HEADER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:6a11cb,100:2575fc&height=260&section=header&text=Huzaifa%20Ahmed&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Aspiring%20AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20Builder%20%E2%80%A2%20Designer&descSize=18&descAlignY=62" alt="Huzaifa Ahmed" />
 </p>
-```
-:::
 
-------------------------------------------------------------------------
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2575FC&center=true&vCenter=true&width=720&height=45&lines=Hey+%F0%9F%91%8B+I'm+Huzaifa+from+Karachi%2C+Pakistan;CS+Undergraduate+%40+DUET+%F0%9F%8E%93;Building+Agentic+AI+with+FastAPI+%2B+LangGraph+%E2%9A%A1;1st+Place+%E2%80%A2+AI+Short+Film+Competition+%F0%9F%8F%86" alt="Typing animation" />
+</p>
 
-## Hey, I'm Huzaifa 👋
+<p align="center">
+  <a href="https://www.linkedin.com/in/huzaifa-ahmed-cs"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ahmedhuzaifa894@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.instagram.com/_huzzaifaa_"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
-I'm a **Computer Science undergraduate at Dawood University of
-Engineering & Technology (DUET)**, interested in building practical
-AI-powered applications and the systems behind them.
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to-AI_Internships-00c853?style=flat-square" alt="Open to AI internships" />
+  <img src="https://img.shields.io/github/followers/huzaifa-ahmed894?style=flat-square&logo=github&color=2575fc&label=Followers" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=huzaifa-ahmed894&label=Profile%20Views&color=6a11cb&style=flat-square" alt="Profile views" />
+</p>
 
-I enjoy working across the stack --- from designing backend logic and
-experimenting with AI agents to shaping the experience people actually
-use. I also bring a background in graphic design, which gives me a
-strong appreciation for clear, thoughtful interfaces.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="480" alt="Coding animation" />
+</p>
 
--   🤖 **Currently exploring:** Agentic AI, LangGraph, RAG and MCP
--   🛠️ **Building:** AI agents and Python backend applications
--   🌱 **Learning:** How to build, evaluate and deploy reliable AI
-    products
--   🤝 **Interested in:** AI engineering, backend development and
-    meaningful collaborations
--   🏆 **Achievement:** 1st place --- AI Short Film Competition, Karachi
-    Youth Summit
+<!-- ================= ABOUT ================= -->
+<h2 align="center">✨ About Me</h2>
 
-## What I work with
+<p align="center">
+  <i>I build AI agents and backend systems,<br/>with a designer's eye for how everything looks and feels.</i>
+</p>
 
-::: {align="center"}
-**AI & Backend**
-
-`<img src="https://skillicons.dev/icons?i=python,fastapi,flask,nodejs" alt="Python, FastAPI, Flask and Node.js" />`{=html}
-
-**Web, Data & Developer Tools**
-
-`<img src="https://skillicons.dev/icons?i=javascript,html,css,tailwind,mysql,mongodb,sqlite,git,github,vscode,postman" alt="Web, database and developer tools" />`{=html}
-
-**AI / Data Libraries**
-
-`<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph" />`{=html}
-`<img src="https://img.shields.io/badge/RAG-4F46E5?style=flat-square" alt="RAG" />`{=html}
-`<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />`{=html}
-`<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />`{=html}
-`<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />`{=html}
-
-**Creative Tools**
-
-`<img src="https://skillicons.dev/icons?i=photoshop,illustrator,premiere,canva" alt="Creative tools" />`{=html}
-:::
-
-## Selected work
-
-```{=html}
-<table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 🤖 Enterprise AI Agent
-
-A restaurant-focused AI agent project, using Xander's as a reference use
-case (not an official product).
-
-**Stack:** Python · FastAPI · LangGraph · Node.js · SQLite
-
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 🌐 Language Translation Tool
-
-A lightweight web application for translating text between languages.
-
-**Stack:** Python · Flask · HTML · JavaScript · deep-translator
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### 🔗 CouplingLens
-
-A software engineering project exploring high coupling, refactoring and
-the impact of software design decisions.
-
-**Focus:** Software Engineering · Refactoring
-
-```{=html}
-</td>
-```
-```{=html}
-<td width="50%" valign="top">
-```
-### ✨ More experiments
-
-I also use GitHub to document coursework, smaller builds and experiments
-as I learn new tools and concepts.
-
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+<table align="center">
+  <tr>
+    <td align="center" width="25%">🔭<br/><b>Building</b><br/><sub>Enterprise AI Agent<br/>for a restaurant</sub></td>
+    <td align="center" width="25%">🌱<br/><b>Learning</b><br/><sub>LangGraph · RAG<br/>MCP Servers</sub></td>
+    <td align="center" width="25%">🎓<br/><b>Studying</b><br/><sub>BS Computer Science<br/>DUET, Karachi</sub></td>
+    <td align="center" width="25%">🏆<br/><b>Fun Fact</b><br/><sub>1st place, AI short film<br/>Karachi Youth Summit</sub></td>
+  </tr>
 </table>
-```
-> **Project links:** Add the exact repository links to these project
-> titles once the repositories are selected. I have intentionally not
-> guessed repository URLs.
 
-## Experience & milestones
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
+</p>
 
-  -----------------------------------------------------------------------
-  Period                              Experience
-  ----------------------------------- -----------------------------------
-  Sep 2026 -- Present                 Python for AI Track Trainee ·
-                                      Ashreitech Academy, NASTP
+<!-- ================= TECH STACK ================= -->
+<h2 align="center">🛠️ Tech Stack</h2>
 
-  Sep 2026                            Remote AI Intern · CodeAlpha
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,flask,js,html,css,nodejs,tailwind,sqlite,mysql,mongodb,git,github,vscode,postman,ps,ai,pr,canva&perline=10" alt="Tech stack" />
+</p>
 
-  Sep 2025 -- May 2026                Freelance Graphic Designer &
-                                      Content Creator
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/RAG-6a11cb?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/MCP-2575fc?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-00bfa5?style=flat-square" alt="Prompt Engineering" />
+</p>
 
-  2024 -- Present                     BS Computer Science · DUET, Karachi
-  -----------------------------------------------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
+</p>
 
-**Selected learning & achievements**
+<!-- ================= PROJECTS ================= -->
+<h2 align="center">🚀 Featured Projects</h2>
 
--   🏆 1st Place --- AI Short Film Competition, Karachi Youth Summit
-    (2026)
--   Google AI Essentials Certificate
--   Deloitte Virtual Experience --- Python
--   Gemini & AI Tools Training
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>🍽️ Enterprise AI Agent</h3>
+      <sub>A fully working AI agent for a restaurant<br/>(Xander's as the reference use case)</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+    </td>
+    <td align="center" width="33%">
+      <h3>🌐 Language Translation Tool</h3>
+      <sub>Web app that translates text<br/>between languages using deep-translator</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+    </td>
+    <td align="center" width="33%">
+      <h3>🔗 CouplingLens</h3>
+      <sub>Website on high coupling and refactoring,<br/>with the full project report</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Software_Engineering-6a11cb?style=flat-square" />
+      <img src="https://img.shields.io/badge/Group_Project-2575fc?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
-## GitHub activity
+<!-- ================= JOURNEY ================= -->
+<h2 align="center">💼 Journey</h2>
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=huzaifa-ahmed894&show_icons=true&hide_border=true&theme=transparent&title_color=60A5FA&icon_color=60A5FA&text_color=9CA3AF&rank_icon=github" alt="GitHub statistics" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa-ahmed894&layout=compact&hide_border=true&theme=transparent&title_color=60A5FA&text_color=9CA3AF&langs_count=6" alt="Most used languages" />`{=html}
+<table align="center">
+  <tr><td align="center"><b>Sep 2026 – Now</b></td><td>🎓 Python for AI Trainee</td><td>Ashreitech Academy, NASTP</td></tr>
+  <tr><td align="center"><b>Sep 2026</b></td><td>🤖 AI Intern (Remote)</td><td>CodeAlpha</td></tr>
+  <tr><td align="center"><b>Sep 2025 – May 2026</b></td><td>🎨 Graphic Designer &amp; Content Creator</td><td>Nature Cafe and Bar · Thriftinity · Pizza 360</td></tr>
+  <tr><td align="center"><b>2024 – Now</b></td><td>📚 BS Computer Science</td><td>DUET, Karachi</td></tr>
+</table>
 
-`<img src="https://github-readme-activity-graph.vercel.app/graph?username=huzaifa-ahmed894&bg_color=00000000&color=9CA3AF&line=3B82F6&point=60A5FA&area=true&hide_border=true&custom_title=Contribution%20Activity" width="96%" alt="Contribution activity graph" />`{=html}
-:::
+<p align="center">
+  <img src="https://img.shields.io/badge/🏆_1st_Place-AI_Short_Film_Competition_2026-FFD700?style=for-the-badge&labelColor=333" alt="1st place" /><br/>
+  <img src="https://img.shields.io/badge/Google-AI_Essentials-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google AI Essentials" />
+  <img src="https://img.shields.io/badge/Deloitte-Python_Virtual_Experience-86BC25?style=flat-square" alt="Deloitte" />
+</p>
 
-------------------------------------------------------------------------
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="divider" />
+</p>
 
-::: {align="center"}
-### Have an idea worth building?
+<!-- ================= STATS ================= -->
+<h2 align="center">📊 GitHub Stats</h2>
 
-I'm always glad to connect with people working on AI, software and
-creative technology.
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=huzaifa-ahmed894&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa-ahmed894&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+</p>
 
-`<a href="https://www.linkedin.com/in/huzaifa-ahmed-cs">`{=html}`<img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />`{=html}`</a>`{=html}
-`<a href="mailto:ahmedhuzaifa894@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Send%20an%20Email-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />`{=html}`</a>`{=html}
+<!-- ================= FOOTER ================= -->
+<h3 align="center">💬 Let's build something great together</h3>
 
-`<sub>`{=html}Building, learning, and improving --- one project at a
-time.`</sub>`{=html}
-:::
+<p align="center">
+  <a href="mailto:ahmedhuzaifa894@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-ahmedhuzaifa894@gmail.com-2575fc?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=110&section=footer" alt="Footer" />
+</p>
